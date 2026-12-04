@@ -1,0 +1,16 @@
+category,typical_objects,responsible_department
+Roads,"carriageway and sidewalks of city streets: potholes, paving, manholes and storm drains, signs, markings, traffic lights, barriers; snow and ice on streets and sidewalks",CR
+Roads,the same objects on lanes and local passages (streets of local importance),district department
+Roads,temporary roads and missing sidewalks in housing estates not yet handed over to the city,district department
+Waste,"container sites: emptying, bulky waste left at the site, damaged containers and fences",CW
+Waste,container sites in housing estates not yet handed over to the city operator,district department
+Waste,litter and street litter bins along avenues and the Ring Road,CR
+Waste,"litter on other streets and lawns, street litter bins, illegal dumps on vacant land, construction debris",district department
+Lighting,"street lighting on city streets: lamps, posts, cables, lights that never were switched on",CL
+Lighting,street lighting on lanes and local passages,district department
+Lighting,"lighting inside residential blocks: over entrances, in yards, passages and at playgrounds - unless the lamp is fed from the street network (then CL)",district department
+Yards and playgrounds,"everything inside residential blocks: driveways and parking, playground and sports equipment, benches, snow and ice in yards",district department
+Trees and greenery,"fallen, dead or dangerous trees, pruning, mowing, lawns and flowerbeds",district department
+Trees and greenery,trees fallen onto the carriageway of an avenue,CR
+Other,bus stop shelters and their equipment,CR
+Other,"graffiti, abandoned vehicles, stray animals, icicles and snow on roofs, leaks and excavations left by utilities, stairs, ramps, fences, rental scooters",district department

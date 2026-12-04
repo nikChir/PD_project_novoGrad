@@ -1,0 +1,731 @@
+report_id,audited_at,auditor,verdict
+R0292802,2025-03-12,A1,work not visible
+R0292814,2025-03-11,A1,work not visible
+R0292924,2025-03-17,A2,work visible
+R0293115,2025-03-30,A2,work visible
+R0293218,2025-03-22,A1,work visible
+R0293339,2025-03-25,A1,work visible
+R0294069,2025-03-25,A1,work visible
+R0294714,2025-03-29,A2,work visible
+R0294790,2025-03-24,A1,work not visible
+R0294875,2025-03-21,A1,work visible
+R0295040,2025-03-19,A2,work visible
+R0295972,2025-03-20,A1,work visible
+R0295987,2025-04-03,A1,work visible
+R0296460,2025-03-28,A1,work visible
+R0296557,2025-03-24,A2,work visible
+R0296756,2025-03-22,A2,work visible
+R0296870,2025-03-28,A1,work visible
+R0297507,2025-03-28,A2,work visible
+R0298054,2025-03-29,A1,work not visible
+R0298685,2025-03-31,A1,work not visible
+R0299016,2025-04-01,A2,work visible
+R0299653,2025-04-07,A2,work visible
+R0299681,2025-04-11,A1,work visible
+R0300930,2025-04-07,A1,work visible
+R0302275,2025-04-03,A2,work visible
+R0303212,2025-04-17,A2,work visible
+R0305583,2025-04-24,A1,work visible
+R0306105,2025-04-20,A2,work visible
+R0306116,2025-04-20,A1,work visible
+R0306236,2025-04-07,A1,work visible
+R0306728,2025-04-25,A2,work not visible
+R0307570,2025-04-25,A2,work visible
+R0307581,2025-04-17,A2,work visible
+R0307587,2025-04-28,A2,work not visible
+R0308668,2025-04-27,A1,work visible
+R0309219,2025-04-23,A1,work not visible
+R0309482,2025-04-12,A1,work visible
+R0310039,2025-05-04,A2,work visible
+R0311113,2025-05-05,A1,work not visible
+R0311381,2025-04-23,A1,work visible
+R0312462,2025-04-27,A2,work not visible
+R0312804,2025-04-25,A1,work not visible
+R0313383,2025-04-22,A1,work not visible
+R0313580,2025-05-02,A1,work not visible
+R0313618,2025-04-29,A1,work visible
+R0313692,2025-04-23,A1,work not visible
+R0313708,2025-04-18,A1,work visible
+R0313854,2025-04-28,A2,work visible
+R0314481,2025-04-27,A2,work not visible
+R0315115,2025-04-30,A2,work not visible
+R0315896,2025-04-26,A2,work not visible
+R0316810,2025-04-21,A1,work not visible
+R0316835,2025-04-27,A1,work visible
+R0317546,2025-05-09,A1,work visible
+R0318555,2025-04-24,A2,work visible
+R0319119,2025-04-30,A1,work not visible
+R0319224,2025-05-03,A2,work not visible
+R0319277,2025-04-28,A2,work not visible
+R0319405,2025-04-25,A1,work visible
+R0320260,2025-05-05,A2,work not visible
+R0320308,2025-05-08,A1,work visible
+R0320457,2025-04-23,A1,work not visible
+R0321128,2025-04-27,A1,work not visible
+R0321516,2025-04-27,A1,work not visible
+R0321702,2025-04-27,A1,work not visible
+R0321890,2025-04-19,A2,work visible
+R0322042,2025-04-17,A1,work not visible
+R0322121,2025-04-30,A1,work visible
+R0322491,2025-04-30,A2,work visible
+R0323258,2025-05-06,A2,work visible
+R0323749,2025-05-01,A1,work visible
+R0323847,2025-04-24,A1,work visible
+R0324919,2025-05-06,A1,work visible
+R0325139,2025-04-29,A2,work not visible
+R0325837,2025-04-25,A2,work not visible
+R0326089,2025-04-28,A2,work visible
+R0326987,2025-04-30,A2,work not visible
+R0327498,2025-05-14,A1,work not visible
+R0327778,2025-05-06,A1,work visible
+R0328460,2025-05-03,A1,work not visible
+R0328623,2025-05-16,A1,work not visible
+R0328873,2025-05-11,A2,work visible
+R0329365,2025-05-02,A1,work visible
+R0329753,2025-05-18,A2,work visible
+R0329872,2025-05-08,A1,work visible
+R0330272,2025-05-02,A2,work visible
+R0330536,2025-05-06,A2,work not visible
+R0330631,2025-05-02,A2,work visible
+R0332406,2025-05-16,A2,work visible
+R0333162,2025-05-01,A1,work not visible
+R0333354,2025-05-05,A1,work visible
+R0333636,2025-05-09,A1,work not visible
+R0333884,2025-05-07,A1,work visible
+R0334028,2025-05-12,A2,work visible
+R0334257,2025-05-05,A1,work not visible
+R0334812,2025-05-13,A1,work not visible
+R0334907,2025-05-05,A2,work visible
+R0334971,2025-05-13,A1,work visible
+R0334980,2025-05-13,A1,work not visible
+R0335014,2025-05-16,A2,work not visible
+R0335699,2025-05-17,A1,work visible
+R0336138,2025-05-03,A1,work visible
+R0336303,2025-05-05,A1,work visible
+R0336932,2025-05-13,A1,work not visible
+R0336941,2025-05-13,A1,work not visible
+R0337344,2025-05-20,A1,work visible
+R0337487,2025-05-11,A2,work not visible
+R0337551,2025-05-09,A2,work not visible
+R0337859,2025-05-14,A1,work visible
+R0338535,2025-05-13,A1,work not visible
+R0338569,2025-05-09,A2,work not visible
+R0338654,2025-05-14,A1,work visible
+R0338926,2025-05-19,A2,work not visible
+R0339988,2025-05-05,A1,work not visible
+R0340570,2025-05-26,A1,work visible
+R0340965,2025-05-15,A2,work visible
+R0341180,2025-05-11,A2,work visible
+R0341730,2025-05-10,A1,work visible
+R0341971,2025-05-23,A2,work visible
+R0342134,2025-05-16,A1,work not visible
+R0343180,2025-05-19,A1,work visible
+R0343611,2025-05-15,A1,work not visible
+R0343765,2025-05-08,A1,work visible
+R0343840,2025-05-11,A2,work not visible
+R0344503,2025-05-22,A1,work not visible
+R0344695,2025-05-24,A2,work visible
+R0344953,2025-05-17,A2,work not visible
+R0345326,2025-05-14,A2,work visible
+R0345488,2025-05-14,A1,work not visible
+R0345519,2025-05-10,A1,work visible
+R0346052,2025-05-29,A1,work visible
+R0346403,2025-05-14,A1,work visible
+R0346570,2025-05-29,A1,work visible
+R0346829,2025-05-18,A2,work not visible
+R0346852,2025-06-01,A1,work visible
+R0347887,2025-05-20,A2,work visible
+R0348087,2025-05-23,A1,work visible
+R0348132,2025-05-27,A1,work visible
+R0348371,2025-05-26,A1,work visible
+R0348397,2025-05-20,A1,work not visible
+R0348681,2025-05-25,A2,work visible
+R0349060,2025-05-22,A2,work visible
+R0349494,2025-05-25,A2,work visible
+R0349997,2025-05-28,A2,work visible
+R0350170,2025-05-23,A2,work visible
+R0350896,2025-05-25,A2,work visible
+R0351014,2025-06-06,A1,work visible
+R0351157,2025-06-05,A2,work visible
+R0352161,2025-06-11,A2,work visible
+R0353039,2025-06-06,A2,work not visible
+R0353368,2025-06-12,A2,work not visible
+R0353441,2025-06-18,A1,work not visible
+R0353483,2025-06-16,A2,work visible
+R0353890,2025-06-16,A1,work not visible
+R0353919,2025-06-07,A2,work visible
+R0354027,2025-06-03,A2,work not visible
+R0354084,2025-06-11,A2,work visible
+R0354139,2025-06-13,A2,work visible
+R0354279,2025-06-06,A1,work visible
+R0354409,2025-06-04,A1,work visible
+R0354431,2025-06-18,A2,work not visible
+R0354482,2025-06-07,A2,work visible
+R0355064,2025-06-07,A2,work visible
+R0355852,2025-06-28,A1,work visible
+R0356037,2025-06-07,A2,work visible
+R0356942,2025-06-17,A1,work visible
+R0357293,2025-06-12,A1,work visible
+R0357432,2025-06-20,A1,work visible
+R0357484,2025-06-12,A2,work visible
+R0358449,2025-06-27,A1,work visible
+R0359836,2025-07-01,A2,work not visible
+R0359871,2025-06-24,A1,work not visible
+R0360481,2025-06-28,A1,work visible
+R0361614,2025-07-05,A2,work visible
+R0361961,2025-07-12,A2,work visible
+R0363070,2025-07-13,A2,work visible
+R0364961,2025-07-24,A2,work visible
+R0365690,2025-07-12,A2,work visible
+R0365701,2025-07-12,A2,work not visible
+R0365807,2025-07-17,A1,work visible
+R0366773,2025-07-13,A2,work visible
+R0366792,2025-07-17,A2,work not visible
+R0366918,2025-07-24,A2,work visible
+R0367056,2025-07-17,A1,work not visible
+R0367420,2025-08-04,A1,work visible
+R0368056,2025-07-15,A1,work visible
+R0368154,2025-07-17,A2,work visible
+R0368666,2025-08-06,A2,work visible
+R0368903,2025-08-07,A1,work visible
+R0368979,2025-07-26,A1,work not visible
+R0369276,2025-07-29,A2,work visible
+R0369465,2025-07-23,A2,work visible
+R0370784,2025-07-24,A2,work visible
+R0370855,2025-07-25,A1,work visible
+R0370886,2025-08-08,A2,work visible
+R0370909,2025-08-04,A1,work visible
+R0371492,2025-08-09,A2,work visible
+R0371726,2025-07-30,A2,work visible
+R0371860,2025-08-17,A1,work visible
+R0371948,2025-08-01,A1,work visible
+R0372020,2025-08-11,A2,work visible
+R0372999,2025-08-07,A2,work visible
+R0373390,2025-08-25,A2,work not visible
+R0374053,2025-08-18,A2,work visible
+R0375120,2025-09-03,A2,work visible
+R0375224,2025-08-26,A2,work visible
+R0376944,2025-08-28,A2,work not visible
+R0376996,2025-09-01,A1,work visible
+R0377692,2025-09-12,A1,work not visible
+R0378173,2025-09-06,A2,work visible
+R0378665,2025-09-19,A1,work visible
+R0379474,2025-09-14,A2,work visible
+R0379648,2025-09-01,A2,work visible
+R0380574,2025-09-12,A2,work visible
+R0380678,2025-09-18,A2,work visible
+R0380744,2025-09-10,A1,work visible
+R0381171,2025-09-25,A2,work visible
+R0381216,2025-09-25,A1,work visible
+R0381299,2025-09-29,A2,work visible
+R0381311,2025-09-17,A2,work not visible
+R0381660,2025-09-24,A1,work visible
+R0381902,2025-09-19,A1,work visible
+R0382060,2025-09-27,A1,work visible
+R0382550,2025-09-24,A1,work visible
+R0383005,2025-09-25,A1,work not visible
+R0383612,2025-09-28,A1,work not visible
+R0383751,2025-10-04,A1,work visible
+R0383877,2025-09-26,A1,work visible
+R0384775,2025-09-26,A2,work visible
+R0384829,2025-10-02,A1,work not visible
+R0385011,2025-10-04,A2,work visible
+R0385946,2025-10-06,A2,work visible
+R0386995,2025-10-12,A2,work visible
+R0387244,2025-10-07,A1,work visible
+R0387256,2025-10-10,A1,work visible
+R0387299,2025-09-29,A2,work visible
+R0387612,2025-10-10,A2,work visible
+R0387685,2025-10-11,A2,work visible
+R0387779,2025-10-05,A1,work visible
+R0387929,2025-10-03,A1,work visible
+R0388138,2025-10-10,A2,work not visible
+R0389551,2025-10-14,A2,work visible
+R0389661,2025-10-17,A1,work visible
+R0389879,2025-10-16,A1,work visible
+R0390284,2025-10-11,A1,work visible
+R0390548,2025-10-14,A1,work visible
+R0390846,2025-10-26,A2,work visible
+R0391117,2025-10-17,A1,work not visible
+R0391440,2025-10-28,A2,work not visible
+R0391625,2025-10-23,A1,work visible
+R0391660,2025-10-19,A1,work visible
+R0393009,2025-11-06,A1,work visible
+R0393048,2025-10-31,A1,work visible
+R0393204,2025-11-04,A2,work visible
+R0393541,2025-10-30,A1,work visible
+R0393706,2025-10-30,A2,work visible
+R0393757,2025-10-26,A1,work visible
+R0394022,2025-10-31,A2,work visible
+R0394811,2025-10-27,A1,work visible
+R0395120,2025-11-09,A2,work visible
+R0395174,2025-11-15,A2,work visible
+R0396411,2025-11-14,A2,work visible
+R0398091,2025-11-29,A1,work not visible
+R0398974,2025-11-21,A1,work visible
+R0399474,2025-11-14,A1,work visible
+R0400181,2025-11-23,A2,work not visible
+R0400549,2025-11-28,A1,work visible
+R0400710,2025-12-01,A1,work not visible
+R0400792,2025-11-25,A1,work not visible
+R0401324,2025-11-20,A1,work visible
+R0401488,2025-11-23,A1,work visible
+R0401503,2025-11-18,A2,work not visible
+R0402698,2025-11-14,A1,work visible
+R0402792,2025-11-28,A1,work visible
+R0403384,2025-11-19,A1,work not visible
+R0403756,2025-11-25,A1,work not visible
+R0403833,2025-11-18,A1,work visible
+R0405217,2025-11-30,A2,work visible
+R0405722,2025-11-26,A1,work visible
+R0406056,2025-11-26,A2,work not visible
+R0406839,2025-11-19,A1,work not visible
+R0407366,2025-11-28,A2,work visible
+R0407677,2025-11-25,A2,work visible
+R0407855,2025-11-23,A2,work visible
+R0408999,2025-11-21,A2,work visible
+R0409151,2025-11-25,A1,work visible
+R0409266,2025-12-03,A1,work visible
+R0410725,2025-12-01,A1,work visible
+R0411768,2025-11-28,A1,work not visible
+R0413565,2025-12-06,A1,work not visible
+R0413841,2025-11-29,A1,work visible
+R0414357,2025-12-13,A2,work visible
+R0414717,2025-11-30,A2,work visible
+R0415075,2025-11-25,A2,work visible
+R0415133,2025-11-29,A1,work visible
+R0415620,2025-11-28,A2,work visible
+R0415706,2025-12-01,A2,work visible
+R0416351,2025-12-05,A1,work not visible
+R0417223,2025-12-01,A1,work not visible
+R0417401,2025-12-10,A1,work not visible
+R0418059,2025-12-11,A2,work visible
+R0418267,2025-12-03,A1,work visible
+R0418466,2025-12-04,A1,work not visible
+R0418545,2025-12-05,A1,work not visible
+R0418705,2025-12-03,A2,work visible
+R0418749,2025-12-09,A1,work not visible
+R0419614,2025-11-30,A1,work visible
+R0421176,2025-12-10,A2,work visible
+R0421325,2025-11-28,A1,work visible
+R0421497,2025-12-15,A1,work visible
+R0421656,2025-12-16,A2,work not visible
+R0421960,2025-12-02,A1,work not visible
+R0422256,2025-12-18,A2,work not visible
+R0422816,2025-12-01,A1,work visible
+R0422997,2025-12-11,A1,work visible
+R0423155,2025-11-29,A2,work visible
+R0423360,2025-12-06,A2,work visible
+R0423428,2025-12-13,A1,work visible
+R0423841,2025-12-08,A1,work not visible
+R0423925,2025-12-13,A1,work visible
+R0424960,2025-12-19,A2,work not visible
+R0425275,2025-12-09,A1,work visible
+R0425637,2025-12-12,A1,work visible
+R0425732,2025-12-08,A1,work visible
+R0426290,2025-12-09,A1,work not visible
+R0427209,2025-12-06,A1,work visible
+R0428429,2025-12-14,A1,work visible
+R0428601,2025-12-04,A2,work visible
+R0429508,2025-12-19,A2,work visible
+R0430006,2025-12-08,A1,work visible
+R0430354,2025-12-07,A2,work not visible
+R0432254,2025-12-19,A1,work not visible
+R0432477,2025-12-27,A1,work visible
+R0432707,2025-12-16,A2,work visible
+R0432824,2025-12-25,A1,work not visible
+R0433006,2025-12-15,A2,work not visible
+R0433137,2025-12-17,A1,work visible
+R0433612,2025-12-18,A2,work visible
+R0433929,2025-12-23,A1,work visible
+R0434290,2025-12-16,A2,work not visible
+R0434355,2025-12-23,A2,work visible
+R0434482,2025-12-26,A2,work not visible
+R0434907,2025-12-16,A2,work not visible
+R0434921,2025-12-20,A1,work visible
+R0435113,2025-12-19,A1,work visible
+R0436594,2025-12-30,A1,work visible
+R0436671,2025-12-27,A2,work visible
+R0436689,2025-12-26,A1,work visible
+R0437047,2025-12-13,A2,work visible
+R0438094,2025-12-24,A2,work visible
+R0438230,2025-12-26,A2,work visible
+R0438447,2025-12-23,A1,work visible
+R0438555,2025-12-13,A1,work not visible
+R0439004,2025-12-30,A2,work visible
+R0439385,2025-12-21,A1,work visible
+R0440239,2025-12-30,A1,work not visible
+R0440731,2025-12-29,A2,work not visible
+R0440746,2025-12-30,A2,work visible
+R0441560,2025-12-22,A2,work visible
+R0441879,2025-12-16,A1,work not visible
+R0442492,2026-01-03,A1,work visible
+R0442710,2025-12-22,A1,work visible
+R0442721,2025-12-22,A1,work not visible
+R0444124,2025-12-19,A2,work visible
+R0444150,2025-12-18,A2,work visible
+R0444326,2025-12-15,A1,work visible
+R0444689,2025-12-27,A1,work visible
+R0444788,2025-12-17,A2,work visible
+R0444839,2025-12-18,A1,work visible
+R0444886,2025-12-21,A2,work visible
+R0444941,2025-12-19,A1,work visible
+R0445920,2026-01-06,A1,work not visible
+R0446356,2025-12-23,A1,work not visible
+R0446379,2026-01-01,A2,work visible
+R0446440,2025-12-21,A2,work visible
+R0446678,2025-12-25,A1,work not visible
+R0447660,2026-01-04,A1,work visible
+R0448840,2025-12-26,A2,work not visible
+R0449638,2025-12-27,A2,work visible
+R0450302,2025-12-24,A1,work visible
+R0451067,2026-01-01,A2,work not visible
+R0451393,2026-01-08,A1,work visible
+R0452364,2026-01-02,A2,work not visible
+R0452496,2026-01-04,A2,work visible
+R0452664,2026-01-01,A1,work not visible
+R0452774,2025-12-25,A1,work visible
+R0452929,2026-01-07,A2,work not visible
+R0452956,2026-01-06,A2,work visible
+R0453324,2025-12-29,A2,work visible
+R0453403,2025-12-22,A1,work not visible
+R0453461,2026-01-06,A2,work visible
+R0453474,2026-01-06,A1,work visible
+R0453501,2026-01-12,A1,work not visible
+R0453775,2026-01-04,A2,work visible
+R0454444,2026-01-11,A2,work not visible
+R0456306,2025-12-27,A2,work visible
+R0457462,2026-01-07,A2,work visible
+R0457486,2025-12-29,A1,work visible
+R0458419,2026-01-12,A1,work not visible
+R0459144,2026-01-09,A2,work visible
+R0459209,2025-12-24,A1,work visible
+R0459490,2026-01-07,A1,work visible
+R0460711,2026-01-09,A1,work visible
+R0460885,2025-12-31,A1,work visible
+R0461711,2026-01-13,A2,work not visible
+R0462360,2026-01-06,A1,work visible
+R0462623,2026-01-08,A1,work visible
+R0462986,2025-12-27,A1,work not visible
+R0463108,2026-01-05,A2,work not visible
+R0463714,2026-01-05,A2,work not visible
+R0463840,2026-01-14,A1,work visible
+R0464581,2026-01-12,A1,work visible
+R0464713,2026-01-16,A1,work visible
+R0465106,2026-01-05,A1,work visible
+R0465728,2026-01-08,A1,work visible
+R0466587,2026-01-21,A2,work not visible
+R0468182,2026-01-13,A1,work visible
+R0468412,2026-01-22,A1,work not visible
+R0468710,2026-01-22,A2,work not visible
+R0469418,2026-01-19,A2,work not visible
+R0469889,2026-01-19,A1,work not visible
+R0470196,2026-01-15,A2,work visible
+R0470267,2026-01-19,A1,work visible
+R0470411,2026-01-22,A1,work not visible
+R0470584,2026-01-24,A2,work visible
+R0470748,2026-01-22,A1,work visible
+R0470872,2026-01-14,A1,work not visible
+R0471117,2026-01-26,A2,work visible
+R0471427,2026-01-21,A2,work not visible
+R0471450,2026-01-18,A1,work visible
+R0471824,2026-01-22,A2,work not visible
+R0471936,2026-01-18,A2,work not visible
+R0472050,2026-01-22,A1,work visible
+R0472709,2026-01-21,A2,work visible
+R0473377,2026-01-17,A2,work visible
+R0475377,2026-01-27,A2,work visible
+R0475477,2026-01-20,A1,work not visible
+R0475565,2026-01-15,A2,work visible
+R0476239,2026-01-30,A1,work not visible
+R0476702,2026-01-22,A2,work visible
+R0476894,2026-01-30,A1,work not visible
+R0477508,2026-01-28,A1,work visible
+R0477583,2026-01-31,A1,work visible
+R0478289,2026-01-20,A1,work visible
+R0478730,2026-02-01,A2,work visible
+R0479082,2026-02-09,A1,work visible
+R0479457,2026-02-03,A1,work visible
+R0479548,2026-02-06,A1,work not visible
+R0479786,2026-02-09,A1,work visible
+R0480655,2026-02-11,A1,work visible
+R0480681,2026-01-31,A1,work visible
+R0480738,2026-02-12,A2,work visible
+R0482708,2026-02-19,A1,work visible
+R0482741,2026-02-14,A1,work visible
+R0483723,2026-02-13,A2,work visible
+R0484000,2026-02-20,A1,work visible
+R0485074,2026-02-26,A2,work visible
+R0485249,2026-02-11,A2,work not visible
+R0485753,2026-02-24,A1,work visible
+R0486404,2026-02-14,A2,work visible
+R0486478,2026-02-17,A1,work visible
+R0486793,2026-02-26,A1,work visible
+R0487889,2026-03-11,A1,work visible
+R0488018,2026-03-10,A1,work visible
+R0488043,2026-03-08,A1,work not visible
+R0488240,2026-03-05,A1,work visible
+R0488334,2026-03-02,A1,work visible
+R0488994,2026-03-08,A1,work visible
+R0490090,2026-03-07,A2,work visible
+R0490558,2026-03-21,A1,work visible
+R0490830,2026-03-10,A1,work visible
+R0491377,2026-03-17,A1,work visible
+R0491645,2026-03-06,A2,work visible
+R0492248,2026-03-09,A1,work not visible
+R0492411,2026-03-12,A1,work visible
+R0492919,2026-03-12,A2,work not visible
+R0492984,2026-03-13,A2,work visible
+R0493112,2026-03-07,A1,work visible
+R0493153,2026-03-23,A1,work visible
+R0493535,2026-03-19,A2,work visible
+R0493853,2026-03-14,A2,work visible
+R0494384,2026-03-24,A2,work visible
+R0494799,2026-03-15,A2,work visible
+R0494936,2026-03-19,A2,work not visible
+R0495660,2026-03-18,A2,work visible
+R0495697,2026-03-22,A2,work visible
+R0496222,2026-03-17,A2,work visible
+R0496319,2026-03-23,A2,work visible
+R0496542,2026-03-26,A2,work visible
+R0496633,2026-04-02,A1,work not visible
+R0496893,2026-03-24,A1,work visible
+R0498024,2026-03-28,A2,work visible
+R0499100,2026-03-20,A2,work visible
+R0499220,2026-04-04,A2,work visible
+R0499286,2026-03-30,A1,work not visible
+R0499867,2026-03-18,A1,work not visible
+R0499997,2026-04-08,A1,work not visible
+R0501163,2026-04-04,A1,work visible
+R0502124,2026-04-07,A1,work visible
+R0502186,2026-04-01,A1,work visible
+R0502494,2026-04-10,A1,work visible
+R0503617,2026-04-11,A1,work visible
+R0503988,2026-04-19,A1,work visible
+R0504070,2026-04-12,A1,work not visible
+R0504081,2026-04-06,A1,work visible
+R0504259,2026-04-19,A2,work not visible
+R0504321,2026-04-10,A1,work not visible
+R0505266,2026-04-20,A1,work visible
+R0505349,2026-04-12,A2,work visible
+R0505615,2026-04-06,A1,work visible
+R0506005,2026-04-10,A2,work not visible
+R0506113,2026-04-12,A2,work visible
+R0507630,2026-04-15,A1,work not visible
+R0507755,2026-04-14,A1,work visible
+R0508014,2026-04-19,A1,work visible
+R0509433,2026-04-22,A2,work visible
+R0509510,2026-04-20,A1,work visible
+R0510147,2026-05-01,A2,work visible
+R0510187,2026-04-29,A2,work not visible
+R0510505,2026-04-11,A2,work visible
+R0510529,2026-04-24,A2,work not visible
+R0510624,2026-04-26,A2,work visible
+R0510658,2026-04-30,A2,work not visible
+R0510765,2026-04-19,A2,work visible
+R0510776,2026-04-24,A2,work not visible
+R0511192,2026-04-19,A2,work visible
+R0512923,2026-04-24,A2,work not visible
+R0514019,2026-04-20,A1,work visible
+R0514101,2026-04-16,A1,work not visible
+R0514145,2026-04-16,A1,work not visible
+R0514157,2026-04-30,A2,work not visible
+R0514425,2026-04-22,A1,work not visible
+R0514923,2026-04-22,A1,work not visible
+R0515889,2026-05-01,A2,work not visible
+R0516576,2026-04-28,A1,work visible
+R0516892,2026-04-19,A1,work visible
+R0518616,2026-05-02,A1,work visible
+R0518720,2026-04-19,A1,work not visible
+R0518811,2026-04-24,A1,work visible
+R0518831,2026-05-02,A1,work visible
+R0518871,2026-05-03,A1,work visible
+R0518935,2026-05-03,A1,work visible
+R0519062,2026-04-24,A1,work visible
+R0520572,2026-04-27,A1,work visible
+R0520737,2026-04-22,A2,work not visible
+R0521146,2026-04-26,A1,work not visible
+R0522080,2026-04-24,A2,work visible
+R0522379,2026-05-09,A1,work not visible
+R0523116,2026-05-08,A1,work visible
+R0523530,2026-04-29,A1,work not visible
+R0523941,2026-04-20,A2,work visible
+R0524454,2026-05-05,A1,work not visible
+R0524685,2026-05-09,A2,work visible
+R0524991,2026-05-06,A1,work visible
+R0525416,2026-04-26,A2,work not visible
+R0525940,2026-04-27,A1,work visible
+R0526221,2026-04-23,A2,work visible
+R0526253,2026-05-13,A2,work not visible
+R0526869,2026-05-07,A1,work not visible
+R0527237,2026-04-25,A1,work visible
+R0528140,2026-05-06,A2,work visible
+R0529783,2026-04-29,A1,work visible
+R0530409,2026-05-07,A2,work visible
+R0530474,2026-04-26,A2,work visible
+R0530561,2026-05-02,A1,work visible
+R0530670,2026-05-03,A2,work visible
+R0530706,2026-04-28,A1,work not visible
+R0531327,2026-05-05,A1,work visible
+R0531377,2026-05-13,A1,work visible
+R0531546,2026-05-12,A1,work not visible
+R0531605,2026-05-09,A1,work not visible
+R0531653,2026-05-12,A1,work not visible
+R0531785,2026-05-13,A1,work not visible
+R0531879,2026-05-06,A2,work visible
+R0531922,2026-04-24,A1,work visible
+R0531966,2026-05-02,A1,work visible
+R0531995,2026-04-25,A2,work not visible
+R0532397,2026-05-11,A2,work visible
+R0532432,2026-05-12,A2,work not visible
+R0533249,2026-05-09,A2,work visible
+R0533262,2026-05-08,A1,work visible
+R0533493,2026-05-09,A1,work not visible
+R0533914,2026-05-09,A1,work not visible
+R0534394,2026-05-05,A2,work visible
+R0534573,2026-04-30,A1,work visible
+R0534925,2026-04-26,A2,work visible
+R0535452,2026-04-29,A1,work not visible
+R0535593,2026-05-10,A1,work visible
+R0535852,2026-04-28,A2,work visible
+R0536900,2026-05-01,A1,work visible
+R0536907,2026-05-11,A1,work visible
+R0537112,2026-05-06,A1,work visible
+R0537273,2026-05-04,A2,work not visible
+R0537503,2026-05-14,A1,work visible
+R0538565,2026-05-12,A2,work not visible
+R0538732,2026-05-03,A1,work not visible
+R0539129,2026-05-20,A1,work not visible
+R0539505,2026-05-25,A2,work visible
+R0540114,2026-05-12,A2,work not visible
+R0540176,2026-05-20,A2,work visible
+R0540845,2026-05-05,A1,work not visible
+R0540975,2026-05-03,A1,work visible
+R0541271,2026-05-15,A1,work not visible
+R0541333,2026-05-08,A1,work visible
+R0541619,2026-04-30,A2,work visible
+R0541937,2026-05-02,A2,work visible
+R0542054,2026-05-15,A2,work visible
+R0542336,2026-05-15,A2,work visible
+R0543409,2026-05-08,A1,work not visible
+R0544134,2026-05-14,A1,work visible
+R0544242,2026-05-14,A2,work visible
+R0544422,2026-05-07,A2,work visible
+R0544477,2026-05-06,A2,work visible
+R0545230,2026-05-06,A1,work not visible
+R0545639,2026-05-12,A1,work visible
+R0545749,2026-05-23,A2,work visible
+R0545834,2026-05-17,A1,work visible
+R0545922,2026-05-09,A2,work not visible
+R0546443,2026-05-24,A1,work visible
+R0546921,2026-05-15,A1,work not visible
+R0547316,2026-05-24,A1,work not visible
+R0547879,2026-05-12,A1,work visible
+R0547934,2026-05-25,A1,work visible
+R0548155,2026-05-10,A2,work visible
+R0548530,2026-05-11,A2,work visible
+R0548889,2026-05-02,A2,work visible
+R0548973,2026-05-26,A1,work visible
+R0549202,2026-05-10,A1,work not visible
+R0549796,2026-05-12,A2,work visible
+R0550705,2026-05-13,A1,work visible
+R0551168,2026-05-20,A2,work not visible
+R0551232,2026-05-19,A2,work not visible
+R0551678,2026-05-19,A1,work not visible
+R0551905,2026-05-13,A2,work not visible
+R0551912,2026-05-25,A1,work visible
+R0551924,2026-05-23,A1,work not visible
+R0552015,2026-05-15,A2,work visible
+R0552832,2026-05-24,A1,work visible
+R0552876,2026-05-23,A2,work not visible
+R0552998,2026-05-17,A1,work visible
+R0553212,2026-05-20,A1,work not visible
+R0555472,2026-05-21,A2,work visible
+R0555739,2026-05-19,A2,work visible
+R0557188,2026-05-25,A2,work visible
+R0557539,2026-05-31,A1,work visible
+R0557714,2026-05-24,A2,work not visible
+R0557725,2026-05-31,A2,work visible
+R0557849,2026-05-28,A2,work visible
+R0558002,2026-05-22,A1,work visible
+R0558040,2026-05-20,A2,work visible
+R0558079,2026-05-19,A1,work visible
+R0559017,2026-05-17,A2,work visible
+R0561333,2026-06-02,A2,work visible
+R0561593,2026-05-22,A1,work visible
+R0561820,2026-05-31,A2,work visible
+R0561847,2026-06-08,A2,work visible
+R0562320,2026-06-02,A2,work visible
+R0562883,2026-05-23,A2,work visible
+R0563343,2026-05-29,A2,work visible
+R0563361,2026-05-31,A2,work not visible
+R0563709,2026-06-05,A1,work visible
+R0564075,2026-06-11,A1,work not visible
+R0564437,2026-06-09,A2,work not visible
+R0564634,2026-05-29,A2,work not visible
+R0564817,2026-06-09,A2,work not visible
+R0565377,2026-06-20,A1,work visible
+R0565640,2026-06-17,A1,work visible
+R0565656,2026-06-22,A1,work visible
+R0566284,2026-06-21,A1,work not visible
+R0566580,2026-06-07,A2,work visible
+R0566651,2026-06-10,A1,work not visible
+R0566694,2026-06-22,A1,work visible
+R0566964,2026-06-18,A2,work visible
+R0567062,2026-06-23,A1,work not visible
+R0567577,2026-06-19,A1,work not visible
+R0568764,2026-07-05,A1,work visible
+R0568895,2026-06-16,A2,work visible
+R0569181,2026-06-26,A1,work visible
+R0569495,2026-07-03,A1,work visible
+R0570207,2026-07-06,A1,work visible
+R0570280,2026-07-07,A2,work visible
+R0570620,2026-07-14,A1,work not visible
+R0572143,2026-07-09,A2,work visible
+R0572235,2026-07-09,A2,work visible
+R0572261,2026-06-29,A1,work not visible
+R0572586,2026-07-17,A1,work visible
+R0573512,2026-07-19,A1,work visible
+R0573879,2026-07-22,A2,work not visible
+R0573930,2026-07-15,A1,work not visible
+R0574034,2026-07-16,A2,work visible
+R0574577,2026-07-16,A2,work visible
+R0575301,2026-07-23,A2,work visible
+R0576201,2026-07-27,A1,work visible
+R0576260,2026-07-12,A2,work visible
+R0577024,2026-07-16,A1,work not visible
+R0577165,2026-08-02,A1,work visible
+R0577644,2026-08-01,A1,work not visible
+R0577726,2026-07-25,A2,work visible
+R0578079,2026-07-22,A1,work not visible
+R0578114,2026-07-23,A1,work visible
+R0578702,2026-07-26,A1,work visible
+R0578727,2026-08-04,A2,work visible
+R0580006,2026-08-11,A1,work not visible
+R0580093,2026-07-30,A1,work not visible
+R0580500,2026-08-05,A1,work visible
+R0580569,2026-08-11,A2,work not visible
+R0581177,2026-07-27,A1,work visible
+R0581260,2026-08-11,A2,work not visible
+R0581507,2026-07-30,A1,work visible
+R0581709,2026-08-14,A1,work visible
+R0581983,2026-08-04,A2,work visible
+R0582216,2026-08-17,A1,work not visible
+R0582234,2026-08-14,A2,work visible
+R0582991,2026-08-18,A1,work visible
+R0583714,2026-08-31,A2,work not visible
+R0584175,2026-08-25,A1,work visible
+R0584723,2026-08-26,A1,work visible
+R0584750,2026-08-19,A1,work visible
+R0585068,2026-08-20,A2,work visible
+R0585118,2026-08-21,A1,work not visible
+R0585554,2026-08-31,A1,work visible
+R0585694,2026-08-31,A2,work visible
+R0585708,2026-08-30,A1,work visible
+R0585892,2026-08-24,A2,work visible
+R0585919,2026-08-31,A1,work visible
+R0586868,2026-08-31,A2,work visible
+R0586996,2026-08-31,A2,work visible
+R0587226,2026-08-31,A1,work visible
+R0587728,2026-08-31,A2,work visible
+R0589039,2026-08-31,A1,work visible

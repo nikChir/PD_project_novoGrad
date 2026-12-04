@@ -1,0 +1,16 @@
+department_id,name,type,district,population,share_under_35,area_km2,crews
+D01,District Maintenance Department - Old Town,district,Old Town,95000,0.31,39.6,9
+D02,District Maintenance Department - Zarechye,district,Zarechye,120000,0.38,38.4,11
+D03,District Maintenance Department - Severny,district,Severny,105000,0.34,34.6,10
+D04,District Maintenance Department - Privokzalny,district,Privokzalny,80000,0.33,30.6,8
+D05,District Maintenance Department - Zavodskoy,district,Zavodskoy,110000,0.3,29.0,10
+D06,District Maintenance Department - Ozerny,district,Ozerny,70000,0.36,37.8,7
+D07,District Maintenance Department - Yuzhny,district,Yuzhny,135000,0.41,39.8,12
+D08,District Maintenance Department - Novye Luga,district,Novye Luga,60000,0.55,29.6,7
+D09,District Maintenance Department - Lesopark,district,Lesopark,75000,0.29,32.2,8
+D10,District Maintenance Department - Universitetsky,district,Universitetsky,115000,0.52,45.6,10
+D11,District Maintenance Department - Rechnoy Port,district,Rechnoy Port,90000,0.35,32.3,9
+D12,District Maintenance Department - Vostochny,district,Vostochny,145000,0.44,42.4,12
+CR,City Roads Department,city-wide,,1200000,0.38,432.0,36
+CL,City Lighting Department,city-wide,,1200000,0.38,432.0,14
+CW,City Waste Department,city-wide,,1200000,0.38,432.0,17
