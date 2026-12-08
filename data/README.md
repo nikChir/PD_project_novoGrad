@@ -1,0 +1,9 @@
+# Dataset policy (Case 08, synthetic data)
+
+- `reports_dev.csv.gz` contains records with parsed creation dates from 2024-09-01 through 2026-08-14. The app fits its text vectorizers and runs all demonstrations using **only this development file**. Some invalid/QA records remain in this raw file and are filtered by `matching.py`.
+- `frozen_test_inputs.csv.gz` contains 372 records with dates 2026-08-15 through 2026-08-31. They are **held out from fitting and the live demo**. This is a fixed prospective time split; it is not automatically a labeled quality evaluation. Do not select thresholds after inspecting their outcomes.
+- Source: synthetic Novograd course pack, `case-08-novograd-data.zip`. Original archive had 32,426 rows, including 1,822 pre-2024-09-01 rows outside the stated period. Split uses parsed date (two source formats); 30,604 records fall inside the stated period.
+- The provided data contains **no ground-truth duplicate labels**. For a real frozen-test quality score, a reviewer must label cases without viewing model decisions, write an evaluation script and report both denominators and errors. The pre-existing HW4 review of 100 pairs is **development evidence**, not held-out test performance.
+- Coordinates are synthetic; use conversion 0.001° latitude ~111.3 m and longitude ~68 m from the course data README.
+
+- **Transparency note added for handoff:** during preliminary HW6 preparation this reserved period was examined to build an AI-assisted *exploratory* review of candidate pairs. Although the application is isolated from it and matching thresholds were not refitted here, the sample can no longer be described as wholly unseen by the team. The evaluation owner must disclose this and decide how to establish a genuinely independent final assessment (e.g. new blind labels and a new sealed set) rather than present the exploratory work as one-time final results.
