@@ -1,0 +1,101 @@
+﻿report_id,matched_to_report_id,kind,verdict,note,review_origin,confirmed_by_user
+R0222255,R0221187,duplicate,correct,,user_entered,1
+R0239238,R0233468,return,correct,,user_entered,1
+R0239501,R0226756,return,correct,,user_entered,1
+R0241449,R0241056,duplicate,correct,,user_entered,1
+R0241495,R0233332,return,correct,,user_entered,1
+R0244139,R0234361,return,incorrect,1) The first report mentions the avenue; 2) the second mentions a parking area; 3) a pothole is not necessarily the same problem as crumbling asphalt.,user_entered,1
+R0248829,R0246973,return,correct,"To be honest, I am not sure why the second report mentions car break-ins.",user_entered,1
+R0250850,R0248797,return,correct,,user_entered,1
+R0251113,R0246867,return,correct,,user_entered,1
+R0252298,R0250168,duplicate,correct,,user_entered,1
+R0257908,R0248976,return,correct,,user_entered,1
+R0261841,R0233453,return,correct,,user_entered,1
+R0262519,R0236304,return,correct,,user_entered,1
+R0264913,R0224138,return,correct,,user_entered,1
+R0267769,R0229007,return,correct,,user_entered,1
+R0278671,R0265955,return,correct,,user_entered,1
+R0291064,R0284663,return,correct,,user_entered,1
+R0299388,R0293277,return,correct,,user_entered,1
+R0302900,R0290347,return,uncertain,Not sure. The woman in the first report writes as if her report should not actually be the first one. It sounds like the crew may have just closed the ticket without fixing the problem.,user_entered,1
+R0312969,R0307883,duplicate,correct,,user_entered,1
+R0317913,R0317902,duplicate,correct,,user_entered,1
+R0328718,R0314733,return,correct,"Probably yes, but the different building numbers make me hesitate.",user_entered,1
+R0331689,R0309340,return,correct,,user_entered,1
+R0343840,R0334898,return,correct,,user_entered,1
+R0344188,R0342813,duplicate,correct,,user_entered,1
+R0344305,R0337837,duplicate,correct,,user_entered,1
+R0348027,R0293647,return,uncertain,"It looks more like a duplicate to me. The second report sounds as if it was submitted before the first ticket was closed, although that ticket is marked as closed.",user_entered,1
+R0351372,R0345786,return,correct,,user_entered,1
+R0353936,R0322877,return,correct,,user_entered,1
+R0357758,R0352694,return,correct,,user_entered,1
+R0361295,R0352214,return,correct,,user_entered,1
+R0363749,R0360115,return,correct,,user_entered,1
+R0366062,R0357072,return,correct,,user_entered,1
+R0379325,R0366945,return,correct,,user_entered,1
+R0379845,R0378154,duplicate,correct,,user_entered,1
+R0380882,R0380881,duplicate,correct,,user_entered,1
+R0381932,R0381809,duplicate,correct,,user_entered,1
+R0382027,R0378828,return,correct,,user_entered,1
+R0382418,R0382142,duplicate,correct,,user_entered,1
+R0383321,R0383320,duplicate,correct,,user_entered,1
+R0385736,R0382408,return,correct,,user_entered,1
+R0394201,R0391516,return,correct,,user_entered,1
+R0394336,R0386539,return,correct,,user_entered,1
+R0395537,R0381613,return,correct,,user_entered,1
+R0401295,R0399196,duplicate,incorrect,"Same cafe, but a pothole and faded zebra markings are different defects.",user_confirmed_chat,1
+R0404390,R0403541,duplicate,correct,Same uncleared snow at the crossing while the first ticket was open.,assistant_reviewed_source,0
+R0406614,R0395261,return,correct,Same dumped bags in bushes by the ravine on Rechnikov Avenue.,assistant_reviewed_source,0
+R0411097,R0402662,duplicate,correct,Same dumped refrigerator at Malinovaya 51 before closure.,assistant_reviewed_source,0
+R0411830,R0411182,duplicate,correct,Same tyre pile in a nearby shared yard; 27 versus 27k2 is a minor address ambiguity.,assistant_reviewed_source,0
+R0414188,R0394022,return,correct,Same driveway pothole on Muzeynaya Lane after the first closure.,assistant_reviewed_source,0
+R0415875,R0415874,duplicate,correct,"Same text, pin and category; submitted one minute apart under two report IDs. Possible resubmission, not proven separate residents.",user_confirmed_chat,1
+R0423636,R0412882,duplicate,correct,Same crumbling steps on Khlebnaya; later text adds a music-school landmark.,assistant_reviewed_source,0
+R0423800,R0419324,duplicate,correct,Same distinctive pothole hidden by a puddle on Kuznechnaya Lane.,assistant_reviewed_source,0
+R0425916,R0392308,return,correct,Same old-tyre pile on Torgovaya after closure.,assistant_reviewed_source,0
+R0426876,R0397219,return,correct,Same bus shelter with broken glass at the same named intersection.,assistant_reviewed_source,0
+R0432931,R0413590,return,correct,Same roofless bus stop outside Tsentralnaya 43 toward the railway station.,assistant_reviewed_source,0
+R0440094,R0435283,duplicate,correct,Likely same non-working pole by a house on Metallurgov Avenue.,assistant_reviewed_source,0
+R0441479,R0421831,return,uncertain,Different house numbers (131 vs 127); snow ruts may be on different road segments.,user_confirmed_chat,1
+R0442755,R0439461,duplicate,correct,Same overflowing container site behind the house near Zelenaya Apteka.,assistant_reviewed_source,0
+R0447494,R0422558,return,correct,Same roof snow cornice on Krainyaya; later wording suggests recurrence after closure.,assistant_reviewed_source,0
+R0455040,R0440196,return,correct,Same broken fence at a container site on Geologov Avenue.,assistant_reviewed_source,0
+R0456514,R0450774,duplicate,correct,"Same lamp that stays on all day, last post before the turn on Depovskaya.",assistant_reviewed_source,0
+R0462018,R0395469,return,correct,Same broken streetlamp at the Aviatorov bus stop; 58.7 days after closure.,assistant_reviewed_source,0
+R0464127,R0395537,return,correct,Same sandbox without sand on Tkatskaya after ticket closure.,assistant_reviewed_source,0
+R0467827,R0452483,return,correct,Same concrete and rebar debris beside Rechnoy Park.,assistant_reviewed_source,0
+R0468979,R0453751,return,correct,Same overflowing container site at Vishnevaya / Yuzhnaya.,assistant_reviewed_source,0
+R0469117,R0406711,return,incorrect,Icy entrance steps versus ice across the yard; not clearly the same physical defect.,assistant_reviewed_source,0
+R0472359,R0438865,return,correct,Same broken information board at a nearby bus stop; house 35 vs 37 is plausible.,assistant_reviewed_source,0
+R0487098,R0451660,return,correct,Same unlit lamp post on outer Ring Road at km 8 by the bus stop.,assistant_reviewed_source,0
+R0491856,R0456918,return,uncertain,"Streetlight opposite an unspecified entrance versus house 16, 48 m apart; multiple poles possible.",assistant_reviewed_source,0
+R0498827,R0493250,return,correct,Likely same unemptied bin on Vesennyaya Boulevard near the tyre shop / house 36.,assistant_reviewed_source,0
+R0499041,R0491344,return,incorrect,Sunken manhole cover versus a large road pothole at the same stop.,user_confirmed_chat,1
+R0500204,R0496436,return,correct,Same post-thaw rubbish on Polevaya; later text omits the kindergarten detail.,assistant_reviewed_source,0
+R0504010,R0488546,return,correct,Same branches blocking a nearby traffic light; later text gives school landmark.,assistant_reviewed_source,0
+R0505848,R0504789,duplicate,correct,Same sidewalk ending in mud by the new kindergarten on Yasnaya.,assistant_reviewed_source,0
+R0507238,R0501294,return,uncertain,Pothole in front of house 76 versus at its yard exit; could be separate defects.,assistant_reviewed_source,0
+R0511001,R0503452,return,correct,Same dead birch at the house corner near Metallurgists Park.,assistant_reviewed_source,0
+R0511602,R0504066,return,correct,Likely same empty sandbox; later text adds the clinic landmark.,assistant_reviewed_source,0
+R0517617,R0494655,return,uncertain,Two generic pothole descriptions on Turbinnaya with no specific landmark.,assistant_reviewed_source,0
+R0518047,R0516746,duplicate,correct,Same wheel-breaking pothole by the locksmith shop before closure.,assistant_reviewed_source,0
+R0523017,R0506769,return,correct,Same distinctive pothole at Ring Road km 9; later report specifies the lane.,assistant_reviewed_source,0
+R0536518,R0512516,return,incorrect,Road pothole versus a torn-out bus-stop bench; different physical problems.,assistant_reviewed_source,0
+R0541808,R0541807,duplicate,correct,"All recorded fields except report_id are identical, including exact timestamp. Highly suspicious distinct-ID duplicate.",user_confirmed_chat,1
+R0542280,R0507506,return,correct,Likely same branches obstructing a traffic light on Svyazistov Avenue.,assistant_reviewed_source,0
+R0551964,R0547594,duplicate,correct,Same building-rubble pile beside the new house on Letnyaya.,assistant_reviewed_source,0
+R0557638,R0544242,return,correct,Same missing sidewalk / muddy path opposite the cadet school.,assistant_reviewed_source,0
+R0561494,R0559617,duplicate,correct,Same littered lawn on Metallurgov; later text omits the house number.,assistant_reviewed_source,0
+R0562940,R0555657,return,correct,Same missing timetable at the Domennaya stop opposite Rodnik.,assistant_reviewed_source,0
+R0564703,R0562353,return,incorrect,Old furniture beside the bins versus a lidless container; different issues.,assistant_reviewed_source,0
+R0564737,R0524859,return,correct,Same posters covering the bus stop on Truda Avenue.,assistant_reviewed_source,0
+R0565475,R0545776,return,correct,Same damaged flowerbed by Berezovaya intersection after closure.,assistant_reviewed_source,0
+R0565700,R0565699,duplicate,correct,"Same text, pin and category; submitted one minute apart under two IDs. Resident rating differs; possible resubmission.",user_confirmed_chat,1
+R0566067,R0565916,duplicate,correct,Same roofless railway-bound stop on Svetlaya; linked to the same outing.,assistant_reviewed_source,0
+R0571670,R0548889,return,correct,Same overflowing containers beside Biblioteka stop on Tekstilshchikov.,assistant_reviewed_source,0
+R0576939,R0576697,duplicate,correct,Same unmown grass patch on Geologov; later report gives a map pin.,assistant_reviewed_source,0
+R0578229,R0574229,return,correct,Same climbing frame with a broken bar at Severnaya 9.,assistant_reviewed_source,0
+R0586660,R0585751,duplicate,correct,Same old-tyre pile behind a house on Dvoryanskaya.,assistant_reviewed_source,0
+R0587668,R0578183,return,correct,Same muddy sidewalk ending opposite the cadet school.,assistant_reviewed_source,0
+R0588608,R0588093,duplicate,correct,Same painted drug advertisements on the wall along Truda Avenue.,assistant_reviewed_source,0
+R0589039,R0576426,return,correct,Same window frames and doors obstructing the bins by Pasechnaya bus stop.,assistant_reviewed_source,0
